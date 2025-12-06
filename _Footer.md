@@ -7,4 +7,5 @@ _Dokumentacja mygit_
 
 </div>
 </center>
+
 ---
