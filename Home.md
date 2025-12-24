@@ -51,6 +51,11 @@ mygit log
 mygit get [repo[@snapshot]]
 ```
 
+### Opcjonalnie – nazwij swoje repozytorium dodając opis który w przyszłości pozwoli Ci przypomnieć o czym był projekt
+```bash
+mygit comment "Prosta gierka RTS z widokiem Top Down. Na silniku Pythona."
+```
+
 ---
 
 ## Instalacja
